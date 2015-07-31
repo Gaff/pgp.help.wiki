@@ -1,13 +1,17 @@
-Things I'd like to add:
+Do next
 
-* Forget decrypted private keys after a while
-* Wizards for new users
+* Delete keys
+* Chickenbox for delete everything
+* Footer
+* Intro page
+* Permalinks
+* Save key as
 * Local backup
-* Electron stand alone
-* Modals
+* Electron
 
 Stretch goals
 
+* Forget decrypted private keys after a while
 * Autoimport from private to public
 * Sign / verify
 * Use multiple keys
