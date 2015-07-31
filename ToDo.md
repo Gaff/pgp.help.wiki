@@ -2,7 +2,6 @@ Do next
 
 * Delete keys
 * Chickenbox for delete everything
-* Footer
 * Intro page
 * Permalinks
 * Save key as
