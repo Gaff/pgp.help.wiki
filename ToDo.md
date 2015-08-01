@@ -8,6 +8,7 @@ Do next
 
 Stretch goals
 
+* NgRoute
 * UI Bootstrap to seperate out modals
 * Forget decrypted private keys after a while
 * Autoimport from private to public
