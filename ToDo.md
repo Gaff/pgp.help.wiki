@@ -8,6 +8,7 @@ Do next
 
 Stretch goals
 
+* UI Bootstrap to seperate out modals
 * Forget decrypted private keys after a while
 * Autoimport from private to public
 * Sign / verify
