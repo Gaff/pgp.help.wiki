@@ -1,6 +1,5 @@
 Do next
 
-* Delete keys
 * Chickenbox for delete everything
 * Intro page
 * Permalinks
