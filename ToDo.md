@@ -7,6 +7,7 @@ Do next
 * Electron
 * nojs warning
 * UI Bootstrap to seperate out modals
+
 Stretch goals
 
 * NgRoute
