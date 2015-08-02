@@ -3,7 +3,6 @@ Do next
 * Local backup
 * Electron
 * nojs warning
-* UI Bootstrap to seperate out modals
 
 Stretch goals
 
