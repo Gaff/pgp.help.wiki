@@ -8,7 +8,6 @@ Do next
 Stretch goals
 
 * CRLF issues with exported keys
-* mailto links - anyone actually use these?
 * remove ngAnimate, replace with bootstrap stuff
 * Forget decrypted private keys after a while
 * Intro page could be better I'm sure.
