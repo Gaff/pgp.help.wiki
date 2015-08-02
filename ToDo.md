@@ -1,6 +1,5 @@
 Do next
 
-* Intro page
 * Save key as
 * Local backup
 * Electron
@@ -11,6 +10,8 @@ Stretch goals
 
 * remove ngAnimate, replace with bootstrap stuff
 * Forget decrypted private keys after a while
+* Intro page could be better I'm sure.
+* Form validation on generate, perhaps some warnings too.
 * Autoimport from private to public
 * Sign / verify
 * Frig so that "add key" is active on load
