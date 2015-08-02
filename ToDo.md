@@ -6,11 +6,11 @@ Do next
 * Local backup
 * Electron
 * nojs warning
-
+* UI Bootstrap to seperate out modals
 Stretch goals
 
 * NgRoute
-* UI Bootstrap to seperate out modals
+* remove ngAnimate, replace with bootstrap stuff
 * Forget decrypted private keys after a while
 * Autoimport from private to public
 * Sign / verify
