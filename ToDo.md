@@ -6,6 +6,7 @@ Do next
 
 Stretch goals
 
+* Force https server side
 * CRLF issues with exported keys
 * remove ngAnimate, replace with bootstrap stuff
 * Forget decrypted private keys after a while
