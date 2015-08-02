@@ -1,6 +1,5 @@
 Do next
 
-* Save key as
 * Local backup
 * Electron
 * nojs warning
@@ -8,6 +7,7 @@ Do next
 
 Stretch goals
 
+* CRLF issues with exported keys
 * mailto links - anyone actually use these?
 * remove ngAnimate, replace with bootstrap stuff
 * Forget decrypted private keys after a while
