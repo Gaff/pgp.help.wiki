@@ -5,6 +5,7 @@ Do next
 * Save key as
 * Local backup
 * Electron
+* nojs warning
 
 Stretch goals
 
