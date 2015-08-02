@@ -1,7 +1,6 @@
 Do next
 
 * Intro page
-* Permalinks
 * Save key as
 * Local backup
 * Electron
