@@ -6,6 +6,7 @@ Do next
 
 Stretch goals
 
+* Split out index.html templated and inject them in at build time.
 * Fix pasted keys with bad CRLF
 * Apply markup to output (markdown, html escape, etc?)
 * Force https server side
