@@ -9,14 +9,12 @@ Stretch goals
 * Split out index.html templated and inject them in at build time.
 * Fix pasted keys with bad CRLF
 * Apply markup to output (markdown, html escape, etc?)
-* Force https server side
 * CRLF issues with exported keys
 * remove ngAnimate, replace with bootstrap stuff
 * Forget decrypted private keys after a while
 * Intro page could be better I'm sure.
 * Form validation on generate, perhaps some warnings too.
 * Sign / verify
-* Frig so that "add key" is active on load
 * Encrypt with multiple keys
 * Browser plugin
 * gmail (et al) support
@@ -24,3 +22,5 @@ Stretch goals
 * clipboard integration
 * Collapse rather than fade
 * HPKP - requires new host :(
+* Tag builds with revision as well as timestamp
+* Unify CNAME and GH_REF variables
