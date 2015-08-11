@@ -1,8 +1,10 @@
 Do next
 
+* Local storage isn't secure in some cases.
 * Local backup
 * Electron
 * nojs warning
+* Browser plugin
 
 Stretch goals
 
@@ -16,7 +18,6 @@ Stretch goals
 * Form validation on generate, perhaps some warnings too.
 * Sign / verify
 * Encrypt with multiple keys
-* Browser plugin
 * gmail (et al) support
 * (opt-in) cloud storage
 * clipboard integration
